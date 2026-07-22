@@ -1,4 +1,3 @@
-#shardulsiddha
 <h1 align="center">Hi 👋, I'm Shardul Sunil Siddha</h1>
 <h3 align="center">A Passionate Computer Engineering Students from India</h3>
 
